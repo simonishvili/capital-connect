@@ -1,98 +1,103 @@
 /* ==========================================================================
-   Capital Connect — Official Brand Design System & Local Typography
-   Domain: capitalconnect.ge
-   Preserves the established Capital Connect brand palette (White, Deep Navy,
-   Signature Emerald Teal, Soft Periwinkle & Warm Aurora Accents).
+   Capital Connect — Design Tokens (Light-Theme Specification)
+   Desktop reference: 1280 x 1803 px
    ========================================================================== */
 
-/* Locally Hosted Variable Fonts (Zero external CDN calls) */
-@font-face {
-  font-family: 'Manrope';
-  src: url('../assets/fonts/manrope-latin-wght-normal.woff2') format('woff2-variations'),
-       url('../assets/fonts/manrope-latin-wght-normal.woff2') format('woff2');
-  font-weight: 200 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Inter';
-  src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2-variations'),
-       url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
-  /* Established Capital Connect Brand Palette */
-  --cc-navy: #001D3D;               /* Primary deep institutional navy */
-  --cc-navy-deep: #041122;          /* Footer dark institutional base */
-  --cc-navy-mid: #0A2B52;           /* Elevated card fill on navy bands */
-  --cc-navy-border: #174173;        /* Subtle hairline border on dark bands */
+  /* Core Color Palette */
+  --cc-primary: #009D90;
+  --cc-teal: #009D90;
+  --cc-teal-hover: #00857A;
+  --cc-teal-active: #00736A;
 
-  --cc-teal: #108E79;               /* Primary signature emerald teal CTA */
-  --cc-teal-hover: #0D7A68;         /* Primary CTA hover state */
-  --cc-teal-bright: #1EC2A6;        /* Luminous teal accent on dark surfaces */
-  --cc-teal-soft: #DDF5F0;          /* Soft teal pill surface on light */
+  --cc-background: #FFFFFF;
+  --cc-surface: #F7F7F7;
+  --cc-secondary-btn-bg: #F7F7FC;
+  --cc-secondary-btn-hover: #EFEFFA;
 
-  --cc-peri: #C0C2F2;               /* Signature soft periwinkle section band */
-  --cc-peri-deep: #5558D4;          /* Deeper indigo-periwinkle accent on light */
-  --cc-peri-soft: #EEF0FF;          /* Ultra-light periwinkle highlight */
+  --cc-navy: #081C3C;
+  --cc-charcoal: #44474E;
+  --cc-logo: #2A2D32;
 
-  /* Neutrals & Surfaces */
-  --cc-white: #FFFFFF;
-  --cc-mist: #F6F8FC;               /* Crisp cool off-white surface */
-  --cc-border-light: #DCE3F0;       /* Hairline border on light surfaces */
-  --cc-ink: #001D3D;                /* Primary text on light */
-  --cc-slate: #465870;              /* Secondary body text on light */
-  --cc-muted-light: #7687A0;        /* Microcopy & labels on light */
+  --cc-network-green: #459B90;
+  --cc-lavender: #C4C4FA;
+  --cc-lavender-halo: rgba(196, 196, 250, 0.6);
+  --cc-orbit-gray: #D5D7E0;
+  --cc-divider: rgba(197, 198, 207, 0.6);
+  --cc-card-border: #EAEAEB;
 
-  --cc-dark-text: #D6E2F0;          /* Body text on dark navy bands */
-  --cc-dark-muted: #8FA6C4;         /* Captions & footer text on dark */
+  /* Ribbon Color Ramp */
+  --cc-ribbon-0: #C2E6FF;
+  --cc-ribbon-18: #A69EFF;
+  --cc-ribbon-47: #FF6E66;
+  --cc-ribbon-70: #FFC95E;
+  --cc-ribbon-84: #FF7AC2;
 
-  /* Signature Refined Gradients */
-  --cc-gradient-hero-accent: linear-gradient(108deg, #108E79 0%, #17A98F 55%, #1EC2A6 100%);
-  --cc-gradient-dark-accent: linear-gradient(108deg, #C0C2F2 0%, #7CDED0 48%, #1EC2A6 100%);
-  --cc-gradient-line: linear-gradient(90deg, #5558D4 0%, #108E79 100%);
+  /* Typography */
+  --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-  /* Typography Families */
-  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Type Scale */
+  --text-hero-size: 48px;
+  --text-hero-lh: 56px;
+  --text-hero-ls: -0.5px;
 
-  /* Fluid Responsive Type Scale */
-  --text-hero: clamp(2.25rem, 3.75vw, 3.85rem);         /* 36px -> 61.6px (clean 2-line lockup with wide clearance) */
-  --text-section: clamp(2rem, 3.6vw, 3.25rem);          /* 32px -> 52px */
-  --text-global: clamp(2.375rem, 4.8vw, 4.5rem);        /* 38px -> 72px */
-  --text-body-lg: clamp(1.0625rem, 1.18vw, 1.1875rem);  /* 17px -> 19px */
-  --text-nav: 0.9375rem;                                /* 15px */
-  --text-label: 0.75rem;                                /* 12px */
-  --text-micro: 0.8125rem;                              /* 13px */
+  --text-section-size: 36px;
+  --text-section-lh: 44px;
+  --text-section-ls: -0.25px;
 
-  /* Layout & Spacing */
-  --container-max: 1280px;
-  --container-pad: clamp(1.25rem, 4vw, 3rem);
-  --section-space: clamp(5rem, 8.8vw, 8.25rem);
-  --header-height: 78px;
+  --text-body-size: 18px;
+  --text-body-lh: 28px;
+  --text-body-ls: 0px;
+
+  --text-card-size: 24px;
+  --text-card-lh: 24px;
+  --text-card-ls: 0.1px;
+
+  --text-cta-size: 15px;
+  --text-cta-lh: 20px;
+  --text-cta-ls: 0.1px;
+
+  --text-diagram-note-size: 16px;
+  --text-diagram-note-lh: 19px;
+  --text-diagram-note-ls: 0.1px;
+
+  --text-cta-note-size: 16px;
+  --text-cta-note-lh: 18px;
+  --text-cta-note-ls: 0.1px;
+
+  --text-eyebrow-size: 13px;
+  --text-eyebrow-lh: 18px;
+  --text-eyebrow-ls: 1.3px;
+
+  --text-coming-soon-size: 12px;
+  --text-coming-soon-lh: 16px;
+  --text-coming-soon-ls: 1.2px;
+
+  --text-footer-size: 13px;
+  --text-footer-lh: 18px;
+  --text-footer-ls: 0.1px;
+
+  /* Spacing Scale */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+
+  /* Layout Dimensions */
+  --section-max-width: 1024px;
+  --content-width: 976px;
+  --chrome-max-width: 1152px;
+  --header-height: 63px;
+  --footer-height: 67px;
 
   /* Radii */
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-xl: 28px;
+  --radius-card: 12px;
   --radius-pill: 9999px;
 
   /* Motion */
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-  --duration-fast: 180ms;
-  --duration-base: 320ms;
-  --duration-slow: 760ms;
-
-  /* Elevation */
-  --shadow-cta: 0 10px 26px -8px rgba(16, 142, 121, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-  --shadow-cta-hover: 0 16px 32px -8px rgba(16, 142, 121, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  --shadow-hero-frame: 0 30px 70px -22px rgba(0, 29, 61, 0.34), 0 10px 28px -12px rgba(0, 29, 61, 0.16);
-  --shadow-light-card: 0 24px 60px -20px rgba(0, 29, 61, 0.14), 0 4px 16px -6px rgba(0, 29, 61, 0.06);
-  --shadow-dark-card-hover: 0 22px 48px -18px rgba(0, 10, 24, 0.6), 0 0 0 1px rgba(30, 194, 166, 0.32);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
 }

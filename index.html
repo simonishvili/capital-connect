@@ -4,19 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Capital Connect — Connecting Opportunity. Unlocking Capital.</title>
-  <meta name="description" content="Capital Connect is an intelligent digital access-to-finance ecosystem connecting businesses, entrepreneurs, financial institutions, investors, IFIs, grant providers and business support providers. Born in Georgia. Built for the World." />
-  <meta name="theme-color" content="#001D3D" />
+  <meta
+    name="description"
+    content="A smarter way for businesses to access finance, investors to discover opportunities, and financial ecosystems to connect. Born in Georgia. Built for the World."
+  />
+  <meta name="theme-color" content="#FFFFFF" />
   <link rel="canonical" href="https://capitalconnect.ge/" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://capitalconnect.ge/" />
   <meta property="og:title" content="Capital Connect — Connecting Opportunity. Unlocking Capital." />
-  <meta property="og:description" content="An intelligent digital access-to-finance ecosystem. Born in Georgia. Built for the World." />
+  <meta
+    property="og:description"
+    content="A smarter way for businesses to access finance, investors to discover opportunities, and financial ecosystems to connect."
+  />
   <meta property="og:image" content="https://capitalconnect.ge/assets/brand/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Capital Connect — Connecting Opportunity. Unlocking Capital." />
-  <meta name="twitter:description" content="An intelligent digital access-to-finance ecosystem. Born in Georgia. Built for the World." />
+  <meta
+    name="twitter:description"
+    content="A smarter way for businesses to access finance, investors to discover opportunities, and financial ecosystems to connect."
+  />
   <meta name="twitter:image" content="https://capitalconnect.ge/assets/brand/og-image.png" />
 
   <!-- Brand Icons -->
@@ -24,9 +33,13 @@
   <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
 
-  <!-- Preload Local Variable Fonts -->
-  <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <!-- Typography: Lato Regular 400 & Bold 700 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
+  />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css" />
@@ -35,480 +48,509 @@
 <body id="top">
   <div class="page-shell">
     <!-- ================================================================
-         01. HEADER
+         1. HEADER
          ================================================================ -->
-    <header class="site-header" id="siteHeader">
-      <div class="container header-inner">
-        <a href="#top" class="brand-link" aria-label="Capital Connect Home">
-          <img
-            src="assets/brand/logo-dark.png"
-            alt="Capital Connect"
-            class="brand-logo"
-            width="108"
-            height="36"
-          />
+    <header class="site-header">
+      <div class="chrome-inner header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Capital Connect Home">
+          <svg
+            class="brand-mark"
+            width="20"
+            height="30"
+            viewBox="0 0 220 340"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M46 170 C16 135 26 48 204 32 C170 74 158 102 148 132 C110 136 76 150 46 170 Z"
+              fill="currentColor"
+            />
+            <path
+              d="M46 170 C16 205 26 292 204 308 C170 266 158 238 148 208 C110 204 76 190 46 170 Z"
+              fill="currentColor"
+            />
+            <ellipse cx="172" cy="170" rx="28" ry="29" fill="currentColor" />
+          </svg>
+          <span class="brand-wordmark">
+            <span>Capital</span>
+            <span>Connect</span>
+          </span>
         </a>
 
-        <nav class="header-actions" aria-label="Primary actions">
-          <span class="status-badge" aria-label="Platform status: Coming soon">
-            <span class="status-dot" aria-hidden="true"></span>
-            COMING SOON
-          </span>
-          <a
-            href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Expression%20of%20Interest&amp;body=Hello%20Capital%20Connect%20Team%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20Capital%20Connect%20and%20its%20upcoming%20launch.%0A%0ABest%20regards%2C"
-            class="btn btn-nav"
-          >
-            <span>Join Our Journey</span>
-            <span class="btn-arrow" aria-hidden="true">&#8599;</span>
-          </a>
-        </nav>
+        <span class="coming-soon-label">COMING SOON</span>
       </div>
     </header>
 
     <main>
       <!-- ================================================================
-           02. HERO SECTION
+           2. HERO & ECOSYSTEM DIAGRAM
            ================================================================ -->
-      <section class="hero" id="hero" aria-labelledby="hero-heading">
-        <div class="hero-aurora" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="eyebrow hero-enter">THE FUTURE OF ACCESS TO FINANCE</p>
+      <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+        <!-- Decorative Multicolor Ribbon Behind Diagram -->
+        <div class="hero-ribbon" aria-hidden="true">
+          <svg
+            class="hero-ribbon__svg"
+            viewBox="0 0 1280 887"
+            preserveAspectRatio="xMidYMid slice"
+            fill="none"
+          >
+            <defs>
+              <clipPath id="ribbonClip">
+                <path
+                  d="M -60 285
+                     C 90 295, 225 415, 345 485
+                     C 475 560, 565 535, 650 465
+                     C 690 432, 735 426, 756 446
+                     C 778 468, 754 514, 704 562
+                     C 620 644, 490 710, 320 718
+                     C 180 724, 60 778, -60 878
+                     Z"
+                />
+              </clipPath>
 
-            <h1 class="hero-title hero-enter hero-enter--delay-1" id="hero-heading">
-              <span class="hero-title__line hero-title__line--primary">Connecting Opportunity.</span>
-              <span class="hero-title__line hero-title__line--accent">Unlocking Capital.</span>
-            </h1>
+              <linearGradient id="ribbonMainGrad" x1="0%" y1="18%" x2="100%" y2="82%">
+                <stop offset="0%" stop-color="#C2E6FF" />
+                <stop offset="18%" stop-color="#A69EFF" />
+                <stop offset="47%" stop-color="#FF6E66" />
+                <stop offset="70%" stop-color="#FFC95E" />
+                <stop offset="84%" stop-color="#FF7AC2" />
+                <stop offset="100%" stop-color="#C2E6FF" />
+              </linearGradient>
 
-            <p class="hero-description hero-enter hero-enter--delay-2">
-              We are building a smarter way for businesses to access finance, investors to discover opportunities, and financial ecosystems to connect.
-            </p>
+              <radialGradient id="ribbonGlowBlue" cx="12%" cy="44%" r="36%">
+                <stop offset="0%" stop-color="#C2E6FF" stop-opacity="0.95" />
+                <stop offset="65%" stop-color="#A69EFF" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#A69EFF" stop-opacity="0" />
+              </radialGradient>
 
-            <div class="hero-cta-group hero-enter hero-enter--delay-3">
-              <a
-                href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Expression%20of%20Interest&amp;body=Hello%20Capital%20Connect%20Team%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20Capital%20Connect%20and%20its%20upcoming%20launch.%0A%0ABest%20regards%2C"
-                class="btn btn-primary"
+              <radialGradient id="ribbonGlowCoral" cx="34%" cy="66%" r="34%">
+                <stop offset="0%" stop-color="#FF6E66" stop-opacity="0.88" />
+                <stop offset="55%" stop-color="#FF7AC2" stop-opacity="0.4" />
+                <stop offset="100%" stop-color="#FF7AC2" stop-opacity="0" />
+              </radialGradient>
+
+              <radialGradient id="ribbonGlowGold" cx="56%" cy="56%" r="30%">
+                <stop offset="0%" stop-color="#FFC95E" stop-opacity="0.92" />
+                <stop offset="60%" stop-color="#FF7AC2" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#A69EFF" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="ribbonEdgeFade" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+                <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.18" />
+              </linearGradient>
+
+              <filter
+                id="ribbonSoftBlur"
+                filterUnits="userSpaceOnUse"
+                x="-200"
+                y="120"
+                width="1200"
+                height="900"
               >
-                <span>Join Our Journey</span>
-                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
-              </a>
-              <p class="microcopy">Currently in development. Something meaningful is in the making.</p>
-            </div>
+                <feGaussianBlur stdDeviation="34" />
+              </filter>
+            </defs>
+
+            <g clip-path="url(#ribbonClip)" opacity="0.68">
+              <rect x="-120" y="200" width="1000" height="740" fill="url(#ribbonMainGrad)" />
+              <ellipse cx="90" cy="420" rx="300" ry="230" fill="url(#ribbonGlowBlue)" filter="url(#ribbonSoftBlur)" />
+              <ellipse cx="340" cy="610" rx="280" ry="200" fill="url(#ribbonGlowCoral)" filter="url(#ribbonSoftBlur)" />
+              <ellipse cx="605" cy="510" rx="235" ry="170" fill="url(#ribbonGlowGold)" filter="url(#ribbonSoftBlur)" />
+              <path
+                d="M -80 520 C 120 490, 290 610, 485 578 C 610 558, 692 496, 754 452"
+                stroke="#FFFFFF"
+                stroke-opacity="0.28"
+                stroke-width="38"
+                stroke-linecap="round"
+                filter="url(#ribbonSoftBlur)"
+              />
+              <rect x="-120" y="200" width="1000" height="740" fill="url(#ribbonEdgeFade)" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="section-inner hero-inner">
+          <!-- Introductory Text -->
+          <div class="hero-intro">
+            <p class="eyebrow">THE FUTURE OF ACCESS TO FINANCE</p>
+            <h1 class="hero-heading" id="hero-heading">
+              <span class="heading-primary">Connecting Opportunity.</span><br />
+              <span class="heading-secondary">Unlocking Capital.</span>
+            </h1>
+            <p class="body-copy hero-subtitle">
+              A smarter way for businesses to access finance, investors to discover opportunities,<br class="desktop-br" />
+              and financial ecosystems to connect.
+            </p>
           </div>
 
-          <!-- Abstract Animated Financial Ecosystem + 3D Globe Visualization -->
-          <div class="hero-visual-frame hero-enter hero-enter--delay-4">
-            <div class="hero-visual">
-              <div class="ecosystem-halo" aria-hidden="true"></div>
-              <canvas id="heroGlobeCanvas" class="hero-globe-canvas" width="600" height="600" aria-hidden="true"></canvas>
-
+          <!-- Ecosystem Visualization -->
+          <div class="ecosystem-block">
+            <div class="ecosystem-diagram-wrap">
               <svg
                 class="ecosystem-svg"
                 id="ecosystemSvg"
-                viewBox="0 0 600 600"
+                viewBox="0 0 896 405.33"
                 role="img"
-                aria-label="Abstract animated financial ecosystem visualization showing Capital Connect at the center connecting Businesses, Entrepreneurs, Banks, Investors, IFIs and DFIs, Grant Providers, and Business Support Providers"
+                aria-labelledby="ecosystemTitle ecosystemDesc"
               >
-                <defs>
-                  <linearGradient id="ccGradStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#C0C2F2" />
-                    <stop offset="100%" stop-color="#1EC2A6" />
-                  </linearGradient>
-                  <linearGradient id="ccGradStrokeRev" x1="100%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#1EC2A6" />
-                    <stop offset="100%" stop-color="#C0C2F2" />
-                  </linearGradient>
-                  <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-                    <stop offset="0%" stop-color="#1EC2A6" stop-opacity="0.28" />
-                    <stop offset="55%" stop-color="#C0C2F2" stop-opacity="0.1" />
-                    <stop offset="100%" stop-color="#001D3D" stop-opacity="0" />
-                  </radialGradient>
-                <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-                  <feGaussianBlur stdDeviation="4" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
+                <title id="ecosystemTitle">Capital Connect Financial Ecosystem</title>
+                <desc id="ecosystemDesc">
+                  Interactive diagram showing Capital Connect at the center connected via orbital paths to seven participants: Banks, Businesses, Entrepreneurs, Business Support, Grant Providers, IFIs and DFIs, and Investors.
+                </desc>
 
-              <!-- Ambient Radial Core Glow -->
-              <circle cx="300" cy="300" r="145" fill="url(#coreGlow)" />
-
-              <!-- Concentric Orbital Rings -->
-              <circle class="orbit-ring orbit-ring--outer" cx="300" cy="300" r="224" />
-              <circle class="orbit-ring orbit-ring--mid" cx="300" cy="300" r="152" />
-              <circle class="orbit-ring orbit-ring--inner" cx="300" cy="300" r="88" />
-              <ellipse
-                cx="300"
-                cy="300"
-                rx="238"
-                ry="116"
-                transform="rotate(-24 300 300)"
-                fill="none"
-                stroke="rgba(167, 156, 255, 0.12)"
-                stroke-width="1"
-              />
-
-              <!-- Subtle Cross-Ecosystem Harmonic Perimeter Arcs -->
-              <g class="eco-harmonics" aria-hidden="true">
-                <path class="eco-link--harmonic" d="M 300 92 Q 402 98 462 172" />
-                <path class="eco-link--harmonic" d="M 462 172 Q 514 256 500 348" />
-                <path class="eco-link--harmonic" d="M 500 348 Q 478 440 398 486" />
-                <path class="eco-link--harmonic" d="M 398 486 Q 300 526 200 486" />
-                <path class="eco-link--harmonic" d="M 200 486 Q 124 438 100 348" />
-                <path class="eco-link--harmonic" d="M 100 348 Q 84 254 136 172" />
-                <path class="eco-link--harmonic" d="M 136 172 Q 198 98 300 92" />
-              </g>
-
-              <!-- Primary Intelligent Connection Paths (Node <-> Capital Connect Core) -->
-              <g class="eco-links">
-                <!-- 1. Businesses -->
-                <path class="eco-link" data-node="businesses" d="M 300 92 Q 282 194 300 300" />
-                <path class="eco-link-pulse" data-node="businesses" d="M 300 92 Q 282 194 300 300" style="animation-delay: 0s;" />
-
-                <!-- 2. Banks -->
-                <path class="eco-link" data-node="banks" d="M 462 172 Q 396 248 300 300" />
-                <path class="eco-link-pulse eco-link-pulse--alt" data-node="banks" d="M 462 172 Q 396 248 300 300" style="animation-delay: -1.4s;" />
-
-                <!-- 3. Investors -->
-                <path class="eco-link" data-node="investors" d="M 500 348 Q 406 306 300 300" />
-                <path class="eco-link-pulse" data-node="investors" d="M 500 348 Q 406 306 300 300" style="animation-delay: -2.8s;" />
-
-                <!-- 4. IFIs & DFIs -->
-                <path class="eco-link" data-node="ifis" d="M 398 486 Q 368 386 300 300" />
-                <path class="eco-link-pulse eco-link-pulse--alt" data-node="ifis" d="M 398 486 Q 368 386 300 300" style="animation-delay: -4.1s;" />
-
-                <!-- 5. Grant Providers -->
-                <path class="eco-link" data-node="grants" d="M 200 486 Q 232 386 300 300" />
-                <path class="eco-link-pulse" data-node="grants" d="M 200 486 Q 232 386 300 300" style="animation-delay: -5.2s;" />
-
-                <!-- 6. Business Support Providers -->
-                <path class="eco-link" data-node="support" d="M 100 348 Q 194 306 300 300" />
-                <path class="eco-link-pulse eco-link-pulse--alt" data-node="support" d="M 100 348 Q 194 306 300 300" style="animation-delay: -0.9s;" />
-
-                <!-- 7. Entrepreneurs -->
-                <path class="eco-link" data-node="entrepreneurs" d="M 136 172 Q 204 248 300 300" />
-                <path class="eco-link-pulse" data-node="entrepreneurs" d="M 136 172 Q 204 248 300 300" style="animation-delay: -3.5s;" />
-              </g>
-
-              <!-- Subtle Orbiting Micro-Sparks (Animated via JS) -->
-              <g id="orbitSparks" aria-hidden="true">
-                <circle r="2.6" fill="#36D8BA" filter="url(#softGlow)" opacity="0.85" />
-                <circle r="2.2" fill="#A79CFF" filter="url(#softGlow)" opacity="0.78" />
-                <circle r="2" fill="#7764EE" filter="url(#softGlow)" opacity="0.72" />
-              </g>
-
-              <!-- Central Capital Connect Hub (Official Brand Mark) -->
-              <g class="eco-core" transform="translate(300, 300)">
-                <circle class="eco-core-aura" r="52" />
-                <circle class="eco-core-aura eco-core-aura--2" r="52" />
-                <circle class="eco-core-ring" r="48" />
-                <circle r="41" fill="none" stroke="rgba(245, 247, 252, 0.08)" stroke-width="1" />
-                <!-- Official Capital Connect Mark (from assets/brand/logo-mark-white.svg) -->
-                <g transform="translate(-17.5, -24.5) scale(0.145)">
-                  <path d="M46 170 C16 135 26 48 204 32 C170 74 158 102 148 132 C110 136 76 150 46 170 Z" fill="#F5F7FC" />
-                  <path d="M46 170 C16 205 26 292 204 308 C170 266 158 238 148 208 C110 204 76 190 46 170 Z" fill="#F5F7FC" />
-                  <ellipse cx="172" cy="170" rx="28" ry="29" fill="#36D8BA" />
+                <!-- Three Concentric Elliptical Orbital Paths -->
+                <g class="ecosystem-orbits" aria-hidden="true">
+                  <ellipse class="orbit orbit--outer" cx="448" cy="202.67" rx="362.665" ry="147.2" />
+                  <ellipse class="orbit orbit--middle" cx="448" cy="202.66" rx="272" ry="110.93" />
+                  <ellipse class="orbit orbit--inner" cx="448" cy="202.665" rx="181.33" ry="74.665" />
                 </g>
-              </g>
 
-              <!-- 7 Interconnected Ecosystem Nodes -->
-              <!-- 1. Businesses -->
-              <g class="eco-node" data-node="businesses" tabindex="0" role="group" aria-label="Businesses" transform="translate(300, 92)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-58" y="-17" width="116" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-40" cy="0" r="3.5" fill="#36D8BA" />
-                  <text class="eco-node-label" x="-29" y="4">Businesses</text>
+                <!-- Curved Connections Between Participants and Hub -->
+                <g class="ecosystem-connections" aria-hidden="true">
+                  <path
+                    class="connection-line"
+                    data-participant="banks"
+                    d="M 245.33 70.4 Q 358 112 448 202.67"
+                  />
+                  <path
+                    class="connection-line"
+                    data-participant="businesses"
+                    d="M 128 121.6 Q 272 182 448 202.67"
+                  />
+                  <path
+                    class="connection-line"
+                    data-participant="entrepreneurs"
+                    d="M 140.8 283.73 Q 280 226 448 202.67"
+                  />
+                  <path
+                    class="connection-line connection-line--green"
+                    data-participant="support"
+                    d="M 448 349.86 Q 448 276 448 202.67"
+                  />
+                  <path
+                    class="connection-line"
+                    data-participant="grants"
+                    d="M 755.2 283.73 Q 616 226 448 202.67"
+                  />
+                  <path
+                    class="connection-line"
+                    data-participant="ifis"
+                    d="M 768 121.6 Q 624 182 448 202.67"
+                  />
+                  <path
+                    class="connection-line"
+                    data-participant="investors"
+                    d="M 650.67 70.4 Q 538 112 448 202.67"
+                  />
                 </g>
-              </g>
 
-              <!-- 2. Banks -->
-              <g class="eco-node" data-node="banks" tabindex="0" role="group" aria-label="Banks" transform="translate(462, 172)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-46" y="-17" width="92" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-28" cy="0" r="3.5" fill="#A79CFF" />
-                  <text class="eco-node-label" x="-17" y="4">Banks</text>
+                <!-- Central Hub -->
+                <g class="ecosystem-hub" aria-hidden="true">
+                  <circle class="hub-outer" cx="448" cy="202.67" r="66.135" />
+                  <circle class="hub-inset" cx="448" cy="202.67" r="58.5" />
+                  <text class="hub-label hub-label--top" x="448" y="198">CAPITAL</text>
+                  <text class="hub-label hub-label--bottom" x="448" y="218.5">CONNECT</text>
                 </g>
-              </g>
 
-              <!-- 3. Investors -->
-              <g class="eco-node" data-node="investors" tabindex="0" role="group" aria-label="Investors" transform="translate(500, 348)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-54" y="-17" width="108" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-36" cy="0" r="3.5" fill="#7764EE" />
-                  <text class="eco-node-label" x="-25" y="4">Investors</text>
-                </g>
-              </g>
+                <!-- Seven Ecosystem Participants -->
+                <g class="ecosystem-participants">
+                  <g
+                    class="participant-node"
+                    data-participant="banks"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Banks"
+                  >
+                    <circle class="participant-hit" cx="245.33" cy="70.4" r="24" />
+                    <circle class="participant-halo" cx="245.33" cy="70.4" r="12.8" />
+                    <circle class="participant-dot" cx="245.33" cy="70.4" r="6.4" />
+                    <text class="participant-label" x="245.33" y="49.4">Banks</text>
+                  </g>
 
-              <!-- 4. IFIs & DFIs -->
-              <g class="eco-node" data-node="ifis" tabindex="0" role="group" aria-label="IFIs and DFIs" transform="translate(398, 486)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-57" y="-17" width="114" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-39" cy="0" r="3.5" fill="#A79CFF" />
-                  <text class="eco-node-label" x="-28" y="4">IFIs &amp; DFIs</text>
-                </g>
-              </g>
+                  <g
+                    class="participant-node"
+                    data-participant="businesses"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Businesses"
+                  >
+                    <circle class="participant-hit" cx="128" cy="121.6" r="24" />
+                    <circle class="participant-halo" cx="128" cy="121.6" r="12.8" />
+                    <circle class="participant-dot" cx="128" cy="121.6" r="6.4" />
+                    <text class="participant-label" x="128" y="100.6">Businesses</text>
+                  </g>
 
-              <!-- 5. Grant Providers -->
-              <g class="eco-node" data-node="grants" tabindex="0" role="group" aria-label="Grant Providers" transform="translate(200, 486)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-70" y="-17" width="140" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-52" cy="0" r="3.5" fill="#36D8BA" />
-                  <text class="eco-node-label" x="-41" y="4">Grant Providers</text>
-                </g>
-              </g>
+                  <g
+                    class="participant-node"
+                    data-participant="entrepreneurs"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Entrepreneurs"
+                  >
+                    <circle class="participant-hit" cx="140.8" cy="283.73" r="24" />
+                    <circle class="participant-halo" cx="140.8" cy="283.73" r="12.8" />
+                    <circle class="participant-dot" cx="140.8" cy="283.73" r="6.4" />
+                    <text class="participant-label" x="140.8" y="262.73">Entrepreneurs</text>
+                  </g>
 
-              <!-- 6. Business Support Providers -->
-              <g class="eco-node" data-node="support" tabindex="0" role="group" aria-label="Business Support Providers" transform="translate(100, 348)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-72" y="-22" width="144" height="44" rx="16" />
-                  <circle class="eco-node-dot" cx="-55" cy="0" r="3.5" fill="#7764EE" />
-                  <text class="eco-node-label" x="-44" y="-3">Business Support</text>
-                  <text class="eco-node-sublabel" x="-44" y="12">Providers</text>
-                </g>
-              </g>
+                  <g
+                    class="participant-node"
+                    data-participant="support"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Business Support"
+                  >
+                    <circle class="participant-hit" cx="448" cy="349.86" r="24" />
+                    <circle class="participant-halo" cx="448" cy="349.86" r="12.8" />
+                    <circle class="participant-dot" cx="448" cy="349.86" r="6.4" />
+                    <text class="participant-label" x="448" y="328.86">Business Support</text>
+                  </g>
 
-              <!-- 7. Entrepreneurs -->
-              <g class="eco-node" data-node="entrepreneurs" tabindex="0" role="group" aria-label="Entrepreneurs" transform="translate(136, 172)">
-                <g class="eco-node-inner">
-                  <rect class="eco-node-pill" x="-66" y="-17" width="132" height="34" rx="17" />
-                  <circle class="eco-node-dot" cx="-48" cy="0" r="3.5" fill="#1EC2A6" />
-                  <text class="eco-node-label" x="-37" y="4">Entrepreneurs</text>
+                  <g
+                    class="participant-node"
+                    data-participant="grants"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Grant Providers"
+                  >
+                    <circle class="participant-hit" cx="755.2" cy="283.73" r="24" />
+                    <circle class="participant-halo" cx="755.2" cy="283.73" r="12.8" />
+                    <circle class="participant-dot" cx="755.2" cy="283.73" r="6.4" />
+                    <text class="participant-label" x="755.2" y="262.73">Grant Providers</text>
+                  </g>
+
+                  <g
+                    class="participant-node"
+                    data-participant="ifis"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="IFIs and DFIs"
+                  >
+                    <circle class="participant-hit" cx="768" cy="121.6" r="24" />
+                    <circle class="participant-halo" cx="768" cy="121.6" r="12.8" />
+                    <circle class="participant-dot" cx="768" cy="121.6" r="6.4" />
+                    <text class="participant-label" x="768" y="100.6">IFIs &amp; DFIs</text>
+                  </g>
+
+                  <g
+                    class="participant-node"
+                    data-participant="investors"
+                    tabindex="0"
+                    role="button"
+                    aria-pressed="false"
+                    aria-label="Investors"
+                  >
+                    <circle class="participant-hit" cx="650.67" cy="70.4" r="24" />
+                    <circle class="participant-halo" cx="650.67" cy="70.4" r="12.8" />
+                    <circle class="participant-dot" cx="650.67" cy="70.4" r="6.4" />
+                    <text class="participant-label" x="650.67" y="49.4">Investors</text>
+                  </g>
                 </g>
-              </g>
               </svg>
             </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- ================================================================
-           03. VISION & PRODUCT CONCEPT (Deep Institutional Navy Band)
-           ================================================================ -->
-      <section class="section vision-section" id="vision" aria-labelledby="vision-heading">
-        <div class="container">
-          <div class="vision-header">
-            <div class="reveal">
-              <p class="eyebrow eyebrow--dark">THE VISION</p>
-              <h2 class="section-title" id="vision-heading">Capital Exists.<br />Opportunity Gets Lost.</h2>
-            </div>
-
-            <div class="vision-copy reveal reveal-delay-1">
-              <p>We believe access to finance should be simpler, smarter and more accessible.</p>
-              <p>Capital Connect is building an intelligent digital ecosystem that brings businesses, capital providers and development opportunities closer together.</p>
-            </div>
-          </div>
-
-          <div class="journey-wrapper">
-            <div class="journey-rail" aria-hidden="true"></div>
-
-            <div class="journey-grid">
-              <!-- 01. DISCOVER -->
-              <article class="journey-card reveal reveal-delay-1">
-                <div class="journey-card__top">
-                  <div class="journey-icon" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                      <circle cx="12" cy="12" r="9" />
-                      <polygon points="15.8 8.2 13.8 13.8 8.2 15.8 10.2 10.2 15.8 8.2" />
-                    </svg>
-                  </div>
-                  <span class="journey-step">01</span>
-                </div>
-                <h3 class="journey-card__title">DISCOVER</h3>
-                <p class="journey-card__text">Find relevant financing and growth opportunities.</p>
-              </article>
-
-              <!-- 02. ASSESS -->
-              <article class="journey-card reveal reveal-delay-2">
-                <div class="journey-card__top">
-                  <div class="journey-icon" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M4 19h16" />
-                      <path d="M7 15v-4" />
-                      <path d="M12 15V7" />
-                      <path d="M17 15v-6" />
-                      <circle cx="12" cy="5" r="1.2" fill="currentColor" stroke="none" />
-                    </svg>
-                  </div>
-                  <span class="journey-step">02</span>
-                </div>
-                <h3 class="journey-card__title">ASSESS</h3>
-                <p class="journey-card__text">Understand your financing and investment readiness.</p>
-              </article>
-
-              <!-- 03. IMPROVE -->
-              <article class="journey-card reveal reveal-delay-3">
-                <div class="journey-card__top">
-                  <div class="journey-icon" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M4 17l5.5-5.5 3.5 3.5L20 8" />
-                      <path d="M15 8h5v5" />
-                    </svg>
-                  </div>
-                  <span class="journey-step">03</span>
-                </div>
-                <h3 class="journey-card__title">IMPROVE</h3>
-                <p class="journey-card__text">Identify what is needed to unlock new opportunities.</p>
-              </article>
-
-              <!-- 04. CONNECT -->
-              <article class="journey-card reveal reveal-delay-4">
-                <div class="journey-card__top">
-                  <div class="journey-icon" aria-hidden="true">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                      <circle cx="6.5" cy="12" r="3" />
-                      <circle cx="17.5" cy="7" r="2.5" />
-                      <circle cx="17.5" cy="17" r="2.5" />
-                      <path d="M9.3 10.7L15.1 8" />
-                      <path d="M9.3 13.3L15.1 16" />
-                    </svg>
-                  </div>
-                  <span class="journey-step">04</span>
-                </div>
-                <h3 class="journey-card__title">CONNECT</h3>
-                <p class="journey-card__text">Connect with the right capital and business support providers.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================================================================
-           04. JOIN OUR JOURNEY (Signature Soft Periwinkle Band + White Card)
-           ================================================================ -->
-      <section class="section join-section" id="join" aria-labelledby="join-heading">
-        <div class="container">
-          <div class="join-panel reveal">
-            <h2 class="section-title join-title" id="join-heading">Be Part of What Comes Next.</h2>
-            <p class="join-text">
-              Whether you are building a business, providing capital or supporting economic development, we would love to connect with you.
+            <p class="diagram-instruction" id="diagramInstruction" aria-live="polite">
+              Select any participant in the network to see how Capital Connect brings them together.
             </p>
+          </div>
 
-            <div class="join-cta-wrap">
-              <a
-                href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Expression%20of%20Interest&amp;body=Hello%20Capital%20Connect%20Team%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20Capital%20Connect%20and%20its%20upcoming%20launch.%0A%0ABest%20regards%2C"
-                class="btn btn-primary"
+          <!-- Primary CTA -->
+          <div class="hero-cta-block">
+            <a
+              href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Join%20Our%20Journey"
+              class="btn-primary"
+              id="primaryCta"
+            >
+              <span>Join Our Journey</span>
+              <svg
+                class="btn-icon"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
               >
-                <span>Express Your Interest</span>
-                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
-              </a>
-              <p class="microcopy">No account. No registration. Just a conversation.</p>
-            </div>
-
-            <!-- Selectable & Copyable Email Alternative -->
-            <div class="email-alt">
-              <span class="email-alt__label">Or contact us directly</span>
-              <div class="email-chip">
-                <a
-                  href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Expression%20of%20Interest&amp;body=Hello%20Capital%20Connect%20Team%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20Capital%20Connect%20and%20its%20upcoming%20launch.%0A%0ABest%20regards%2C"
-                  class="email-chip__address"
-                  id="contactEmailText"
-                >capitalconnect.ge@gmail.com</a>
-                <button
-                  type="button"
-                  class="copy-btn"
-                  id="copyEmailBtn"
-                  data-email="capitalconnect.ge@gmail.com"
-                  aria-label="Copy email address capitalconnect.ge@gmail.com"
-                >
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="9" y="9" width="13" height="13" rx="2" />
-                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-                  </svg>
-                  <span id="copyBtnLabel">Copy</span>
-                </button>
-              </div>
-              <span class="sr-only" id="copyStatus" aria-live="polite"></span>
-            </div>
+                <path d="M7 17L17 7" />
+                <path d="M8 7h9v9" />
+              </svg>
+            </a>
+            <p class="cta-note">Currently in development &middot; No registration required</p>
           </div>
         </div>
       </section>
 
+      <div class="divider-wrap" aria-hidden="true">
+        <hr class="section-divider" />
+      </div>
+
       <!-- ================================================================
-           05. GLOBAL VISION (Deep Navy + Official Closing Aurora + Horizon)
+           3. PROBLEM STATEMENT AND FOUR PILLARS
            ================================================================ -->
-      <section class="global-section" id="global" aria-labelledby="global-heading">
-        <div class="global-aurora" aria-hidden="true"></div>
+      <section class="pillars-section" id="pillars" aria-labelledby="pillars-heading">
+        <div class="section-inner pillars-inner">
+          <div class="section-header">
+            <h2 class="section-heading" id="pillars-heading">
+              <span class="heading-primary">Capital Exists.</span><br />
+              <span class="heading-secondary">Opportunity Gets Lost.</span>
+            </h2>
+            <p class="body-copy">
+              We are building an intelligent ecosystem to change that.
+            </p>
+          </div>
 
-        <div class="global-visual" aria-hidden="true">
-          <canvas id="globeCanvas" class="horizon-canvas" width="1280" height="560"></canvas>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="M20 20l-3.8-3.8" />
+                </svg>
+              </span>
+              <h3 class="feature-card__label">Discover</h3>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 20h16" />
+                  <path d="M7 20v-5" />
+                  <path d="M12 20V10" />
+                  <path d="M17 20V5" />
+                </svg>
+              </span>
+              <h3 class="feature-card__label">Assess</h3>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 17l6-6 4 4 8-8" />
+                  <path d="M15 7h6v6" />
+                </svg>
+              </span>
+              <h3 class="feature-card__label">Improve</h3>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="5.5" r="2.5" />
+                  <circle cx="5.5" cy="17.5" r="2.5" />
+                  <circle cx="18.5" cy="17.5" r="2.5" />
+                  <path d="M10.7 7.7L6.8 15.3" />
+                  <path d="M13.3 7.7L17.2 15.3" />
+                  <path d="M8 17.5h8" />
+                </svg>
+              </span>
+              <h3 class="feature-card__label">Connect</h3>
+            </article>
+          </div>
         </div>
+      </section>
 
-        <div class="container global-content reveal">
-          <p class="eyebrow eyebrow--dark global-eyebrow">OUR JOURNEY STARTS HERE</p>
+      <div class="divider-wrap" aria-hidden="true">
+        <hr class="section-divider" />
+      </div>
 
-          <h2 class="global-statement" id="global-heading">
-            <span class="global-statement__line">Born in Georgia.</span>
-            <span class="global-statement__line global-statement__line--accent">Built for the World.</span>
-          </h2>
+      <!-- ================================================================
+           4. ORIGIN AND INTEREST CTA
+           ================================================================ -->
+      <section class="origin-section" id="origin" aria-labelledby="origin-heading">
+        <div class="section-inner origin-inner">
+          <div class="section-header origin-header">
+            <p class="eyebrow">OUR JOURNEY STARTS HERE</p>
+            <h2 class="section-heading" id="origin-heading">
+              <span class="heading-primary">Born in Georgia.</span><br />
+              <span class="heading-secondary">Built for the World.</span>
+            </h2>
+            <p class="body-copy">Be part of what comes next.</p>
+          </div>
 
-          <p class="global-subtext">Building the future of access to finance, together.</p>
+          <a
+            href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Express%20Your%20Interest"
+            class="btn-secondary"
+            id="secondaryCta"
+          >
+            <span>Express Your Interest</span>
+            <span class="btn-secondary__circle" aria-hidden="true">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 5v14" />
+                <path d="M18 13l-6 6-6-6" />
+              </svg>
+            </span>
+          </a>
         </div>
       </section>
     </main>
 
     <!-- ================================================================
-         06. FOOTER
+         5. FOOTER
          ================================================================ -->
     <footer class="site-footer">
-      <div class="container">
-        <div class="footer-top">
-          <div class="footer-brand">
-            <a href="#top" class="brand-link" aria-label="Capital Connect Home">
-              <img
-                src="assets/brand/logo-white.png"
-                alt="Capital Connect"
-                class="footer-logo"
-                width="102"
-                height="34"
-              />
-            </a>
-            <p class="footer-slogan">Connecting Opportunity. Unlocking Capital.</p>
-          </div>
-
-          <div class="footer-contact">
-            <span class="footer-contact__label">Contact</span>
-            <a
-              href="mailto:capitalconnect.ge@gmail.com?subject=Capital%20Connect%20%E2%80%94%20Expression%20of%20Interest&amp;body=Hello%20Capital%20Connect%20Team%2C%0A%0AI%20am%20interested%20in%20learning%20more%20about%20Capital%20Connect%20and%20its%20upcoming%20launch.%0A%0ABest%20regards%2C"
-              class="footer-contact__link"
-            >capitalconnect.ge@gmail.com</a>
-          </div>
-        </div>
-
-        <div class="footer-bottom">
-          <span>&copy; 2026 Capital Connect.</span>
-          <button type="button" class="footer-legal-btn" id="openPrivacyBtn" aria-haspopup="dialog" aria-controls="privacyModal">
-            Privacy Notice
-          </button>
-        </div>
+      <div class="chrome-inner footer-inner">
+        <p class="footer-copyright">
+          &copy; 2026 Capital Connect. Born in Georgia. Built for the World.
+        </p>
+        <span class="coming-soon-label">COMING SOON</span>
       </div>
     </footer>
-  </div>
-
-  <!-- Accessible Privacy Notice Modal -->
-  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" aria-hidden="true">
-    <div class="modal-dialog" role="document">
-      <div class="modal-header">
-        <h2 class="modal-title" id="privacyTitle">Privacy Notice</h2>
-        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Close Privacy Notice">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M18 6L6 18M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p>
-          This pre-launch website for <strong>Capital Connect</strong> is informational only and does not collect, track, or store personal data directly through forms, accounts, or analytics cookies.
-        </p>
-        <p>
-          All typography and visual assets are hosted locally without third-party tracking requests.
-        </p>
-        <p>
-          If you choose to express interest by emailing <a href="mailto:capitalconnect.ge@gmail.com">capitalconnect.ge@gmail.com</a>, your email address and message will be used solely to respond to your inquiry and share updates regarding the Capital Connect launch, and will not be sold or shared with unrelated third parties.
-        </p>
-      </div>
-    </div>
   </div>
 
   <script src="js/main.js" defer></script>
