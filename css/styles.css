@@ -1462,13 +1462,14 @@ button {
 }
 
 .footer-card {
-  background: var(--cc-white);
-  border: 1px solid rgba(220, 232, 228, 0.9);
+  background: #0A0D12;
+  color: var(--cc-white);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 28px;
   padding: clamp(2rem, 4.5vw, 3.5rem) clamp(1.5rem, 4.5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem);
   box-shadow:
-    0 24px 64px -26px rgba(0, 29, 61, 0.12),
-    0 4px 16px -6px rgba(0, 29, 61, 0.05);
+    0 28px 70px -24px rgba(0, 18, 36, 0.34),
+    0 6px 20px -8px rgba(0, 18, 36, 0.2);
 }
 
 .footer-main {
@@ -1498,14 +1499,14 @@ button {
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.028em;
-  color: var(--cc-navy);
+  color: var(--cc-white);
   margin: 0.25rem 0 0;
 }
 
 .footer-description {
   font-size: 0.9375rem;
   line-height: 1.62;
-  color: var(--cc-slate);
+  color: #C2CEDB;
   max-width: 52ch;
   margin: 0;
 }
@@ -1517,11 +1518,11 @@ button {
   flex-shrink: 0;
   padding: 0.55rem 1.05rem;
   border-radius: var(--radius-pill);
-  background: #F3F8F6;
-  border: 1px solid #DFECE8;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   font-size: 0.875rem;
   font-weight: 500;
-  color: #0D5C4E;
+  color: #5EEAD4;
   transition:
     background-color var(--duration-fast) ease,
     border-color var(--duration-fast) ease,
@@ -1529,9 +1530,9 @@ button {
 }
 
 .footer-email-link:hover {
-  background: var(--cc-teal-soft);
-  border-color: rgba(16, 142, 121, 0.38);
-  color: var(--cc-navy);
+  background: rgba(30, 194, 166, 0.14);
+  border-color: rgba(30, 194, 166, 0.45);
+  color: var(--cc-white);
 }
 
 /* Newsletter Subscribe Module */
@@ -1542,8 +1543,8 @@ button {
   gap: 1.75rem 2.5rem;
   padding: clamp(1.35rem, 2.8vw, 1.85rem) clamp(1.35rem, 3vw, 2.15rem);
   border-radius: 20px;
-  background: #F3F8F6;
-  border: 1px solid #E2EEEA;
+  background: #131A22;
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer-newsletter__eyebrow {
@@ -1551,7 +1552,7 @@ button {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #5C726B;
+  color: #5EEAD4;
   margin: 0 0 0.35rem;
 }
 
@@ -1560,14 +1561,14 @@ button {
   font-size: clamp(1.15rem, 1.6vw, 1.35rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--cc-navy);
+  color: var(--cc-white);
   margin: 0 0 0.35rem;
 }
 
 .footer-newsletter__text {
   font-size: 0.875rem;
   line-height: 1.52;
-  color: #536775;
+  color: #BCC9D6;
   margin: 0;
 }
 
@@ -1583,15 +1584,15 @@ button {
   gap: 0.75rem;
   padding: 7px 7px 7px 24px;
   border-radius: var(--radius-pill);
-  background: var(--cc-white);
-  border: 1px solid #DBE7E3;
-  box-shadow: 0 6px 18px -10px rgba(0, 29, 61, 0.12);
+  background: #0A0D12;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.55);
   transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
 }
 
 .footer-newsletter__pill:focus-within {
-  border-color: var(--cc-teal);
-  box-shadow: 0 0 0 3px rgba(16, 142, 121, 0.14);
+  border-color: var(--cc-teal-bright);
+  box-shadow: 0 0 0 3px rgba(30, 194, 166, 0.22);
 }
 
 .footer-newsletter__input {
@@ -1605,20 +1606,20 @@ button {
   font-weight: 300;
   line-height: 1.2;
   letter-spacing: -0.015em;
-  color: var(--cc-navy);
+  color: var(--cc-white);
   padding: 0.45rem 0;
 }
 
 .footer-newsletter__input::placeholder {
   font-weight: 300;
-  color: #8A9CA8;
+  color: #94A3B8;
 }
 
 .footer-newsletter__btn {
   flex-shrink: 0;
   padding: 0.95rem 1.85rem;
   border-radius: var(--radius-pill);
-  background: #0F5E4F;
+  background: #0D6E5D;
   color: var(--cc-white);
   font-family: var(--font-body);
   font-size: 0.95rem;
@@ -1630,7 +1631,7 @@ button {
 }
 
 .footer-newsletter__btn:hover {
-  background: #0B4B3F;
+  background: #108570;
   transform: translateY(-1px);
 }
 
@@ -1644,11 +1645,11 @@ button {
   padding-left: 1rem;
   font-size: 0.8125rem;
   font-weight: 500;
-  color: #0D7A68;
+  color: #5EEAD4;
 }
 
 .footer-newsletter__status.is-error {
-  color: #B42318;
+  color: #FDA4AF;
 }
 
 /* Footer Bottom Row & Circular Social Icons */
@@ -1659,7 +1660,7 @@ button {
   gap: 1.5rem;
   margin-top: clamp(1.75rem, 3vw, 2.25rem);
   padding-top: 1.5rem;
-  border-top: 1px solid #ECF2F0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .footer-bottom__meta {
@@ -1672,18 +1673,18 @@ button {
 .footer-copyright {
   margin: 0;
   font-size: 0.84rem;
-  color: #6B7E8C;
+  color: #A6B5C5;
 }
 
 .footer-legal-link {
   font-size: 0.84rem;
-  color: #6B7E8C;
+  color: #A6B5C5;
   padding: 0;
   transition: color var(--duration-fast) ease;
 }
 
 .footer-legal-link:hover {
-  color: var(--cc-teal);
+  color: var(--cc-white);
 }
 
 .footer-socials {
@@ -1696,9 +1697,9 @@ button {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: #F6F9F8;
-  border: 1px solid #E5EEEC;
-  color: #2B3D4F;
+  background: #151D26;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #E2E8F0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1710,9 +1711,9 @@ button {
 }
 
 .footer-social-btn:hover {
-  background: var(--cc-teal-soft);
-  border-color: rgba(16, 142, 121, 0.4);
-  color: #0B5C4E;
+  background: rgba(30, 194, 166, 0.16);
+  border-color: rgba(30, 194, 166, 0.5);
+  color: #5EEAD4;
   transform: translateY(-2px);
 }
 
